@@ -1,0 +1,41 @@
+{
+  "repo": "mlx-community/Qwen2-Audio-7B-Instruct-4bit",
+  "revision": "c65570002626f41b4dc08b7b54f42f99f3e82e7f",
+  "files": [
+    {
+      "name": "tokenizer_config.json",
+      "size": 638335,
+      "sha256": "c738158e70eeecf25736a6c4d8e5f34cfce683079980757edfb0665a7b2457ed"
+    },
+    {
+      "name": "weights.safetensors",
+      "size": 6562540479,
+      "sha256": "0967cde270ad62aa4824f0bbce283d0a2a6da2825ccf587640753c527d4174da"
+    },
+    {
+      "name": "config.json",
+      "size": 913,
+      "sha256": "39493dad1678533cc2a7ba2de0a573cc926a78ef4c7abef72a6b660159de94b7"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 7028015,
+      "sha256": "f7c9b2dba4a296b1aa76c16a34b8225c0c118978400d4bb66bff0902d702f5b8"
+    },
+    {
+      "name": "merges.txt",
+      "size": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "name": "vocab.json",
+      "size": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 342,
+      "sha256": "4cd7c6c061fe79244c57b0c320b2873f3ee5acce2277f7cc3aced042725680f2"
+    }
+  ]
+}

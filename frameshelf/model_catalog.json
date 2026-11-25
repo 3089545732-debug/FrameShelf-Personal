@@ -1,0 +1,301 @@
+[
+  {
+    "id": "qwen35-122b-q4",
+    "name": "Qwen3.5 122B-A10B Q4",
+    "tag": "qwen3.5:122b-a10b-q4_K_M",
+    "parameters_b": 122,
+    "quantization": "Q4_K_M",
+    "files": [],
+    "ollama_pull": true,
+    "manifest_sha256": "8b9d11d807c57feb1e2ecb0d6cbf40334c37dcc3523bed5540af4f927f112a37",
+    "minimum_ram_gb": 128,
+    "use": "大参数视觉模型，适合高内存的集中分析设备",
+    "size": 81370035877,
+    "source": "Ollama 官方模型仓库 · Qwen 开源权重",
+    "checked": "2026-11-18",
+    "provider": "Qwen",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen36-35b-q8",
+    "name": "Qwen3.6 35B-A3B Q8",
+    "tag": "qwen3.6:35b-a3b-q8_0",
+    "parameters_b": 35,
+    "quantization": "Q8_0",
+    "files": [],
+    "ollama_pull": true,
+    "manifest_sha256": "53003244b9b5f589be78818aaaa646fa242472f776f62ed0ccc224e6c29ee5e2",
+    "minimum_ram_gb": 48,
+    "use": "高精度量化的 35B 视觉模型，适合大内存设备",
+    "size": 38704982733,
+    "source": "Ollama 官方模型仓库 · Qwen 开源权重",
+    "checked": "2026-11-18",
+    "provider": "Qwen",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen38-27b-q4",
+    "name": "Qwen3.8 27B Q4",
+    "tag": "qwen3.8:27b-q4_K_M",
+    "parameters_b": 27,
+    "quantization": "Q4_K_M",
+    "files": [],
+    "ollama_pull": true,
+    "manifest_sha256": "25b843619e944cd0ae6069f94ff4e5e26a16e109ccbc0a66a0f05979ed70098e",
+    "minimum_ram_gb": 32,
+    "use": "大视觉模型，适合本机或集中式分类试验；实际速度取决于素材",
+    "size": 17741871917,
+    "source": "Ollama 官方模型仓库 · Qwen 开源权重",
+    "checked": "2026-11-18",
+    "provider": "Qwen",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen36-35b-q4",
+    "name": "Qwen3.6 35B-A3B Q4",
+    "tag": "qwen3.6:35b-a3b-q4_K_M",
+    "parameters_b": 35,
+    "quantization": "Q4_K_M",
+    "files": [],
+    "ollama_pull": true,
+    "manifest_sha256": "07d35212591fc27746f0a317c975a6d68754fb38e9053d82e25f06057af28522",
+    "local_manifest_sha256": "b6d7b6843ad7fdb1cdc6dd97d88e7a716a0779771dd5c472a4d6aee248c20f56",
+    "minimum_ram_gb": 40,
+    "use": "较大视觉模型，用于集中式分析和本机耗时验证；占用较多内存",
+    "size": 23938333577,
+    "source": "Ollama 官方模型仓库 · Qwen 开源权重",
+    "checked": "2026-11-18",
+    "provider": "Qwen",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen3vl-2b",
+    "name": "Qwen3-VL 2B Instruct",
+    "tag": "qwen3-vl:2b-instruct",
+    "parameters_b": 2,
+    "quantization": "Q4_K_M + F16 vision",
+    "files": [
+      {
+        "name": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+        "size": 1107409952,
+        "sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+        "sources": [
+          "https://modelscope.cn/models/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/master/Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+          "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/main/Qwen3VL-2B-Instruct-Q4_K_M.gguf"
+        ]
+      },
+      {
+        "name": "mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+        "size": 819394848,
+        "sha256": "c3d5afbef5287953acd57b4043d2269456e5761a4eaccb3b71b062996970aea5",
+        "sources": [
+          "https://modelscope.cn/models/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/master/mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+          "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/main/mmproj-Qwen3VL-2B-Instruct-F16.gguf"
+        ]
+      }
+    ],
+    "size": 1926804800,
+    "source": "Qwen 官方仓库 · 魔搭优先 / Hugging Face 备用",
+    "checked": "2026-11-04",
+    "provider": "Qwen",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen3vl-4b",
+    "name": "Qwen3-VL 4B Instruct",
+    "tag": "qwen3-vl:4b-instruct",
+    "parameters_b": 4,
+    "quantization": "Q4_K_M + F16 vision",
+    "files": [
+      {
+        "name": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+        "size": 2497281664,
+        "sha256": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a",
+        "sources": [
+          "https://modelscope.cn/models/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/master/Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+          "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/main/Qwen3VL-4B-Instruct-Q4_K_M.gguf"
+        ]
+      },
+      {
+        "name": "mmproj-Qwen3VL-4B-Instruct-F16.gguf",
+        "size": 836180256,
+        "sha256": "256f3a43bd4205ffef48d6b92715e1e70b5b0e9aef06522584967513a9985331",
+        "sources": [
+          "https://modelscope.cn/models/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/master/mmproj-Qwen3VL-4B-Instruct-F16.gguf",
+          "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/main/mmproj-Qwen3VL-4B-Instruct-F16.gguf"
+        ]
+      }
+    ],
+    "size": 3333461920,
+    "source": "Qwen 官方仓库 · 魔搭优先 / Hugging Face 备用",
+    "checked": "2026-11-04",
+    "provider": "Qwen",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen3vl-8b",
+    "name": "Qwen3-VL 8B Instruct",
+    "tag": "qwen3-vl:8b-instruct",
+    "parameters_b": 8,
+    "quantization": "Q4_K_M + F16 vision",
+    "files": [
+      {
+        "name": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+        "size": 5027784800,
+        "sha256": "67d1659bfe71b89d50b45a4ad1a9e5b997e5bb16ce5da66a6a6167abd569e9e2",
+        "sources": [
+          "https://modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+          "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/main/Qwen3VL-8B-Instruct-Q4_K_M.gguf"
+        ]
+      },
+      {
+        "name": "mmproj-Qwen3VL-8B-Instruct-F16.gguf",
+        "size": 1159029824,
+        "sha256": "ca524100ebf825c9a870db1c580d03879e0da0ab2541697e2458e64891cf9d38",
+        "sources": [
+          "https://modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/master/mmproj-Qwen3VL-8B-Instruct-F16.gguf",
+          "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/main/mmproj-Qwen3VL-8B-Instruct-F16.gguf"
+        ]
+      }
+    ],
+    "size": 6186814624,
+    "source": "Qwen 官方仓库 · 魔搭优先 / Hugging Face 备用",
+    "checked": "2026-11-04",
+    "provider": "Qwen",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen3vl-32b",
+    "name": "Qwen3-VL 32B Instruct",
+    "tag": "qwen3-vl:32b-instruct",
+    "parameters_b": 32,
+    "quantization": "Q4_K_M + F16 vision",
+    "files": [
+      {
+        "name": "Qwen3VL-32B-Instruct-Q4_K_M.gguf",
+        "size": 19762150432,
+        "sha256": "5cf0136e721d6294718ec71fd8c93b17ab5dd4e2714d6079e83fa46571ad94c8",
+        "sources": [
+          "https://modelscope.cn/models/Qwen/Qwen3-VL-32B-Instruct-GGUF/resolve/master/Qwen3VL-32B-Instruct-Q4_K_M.gguf",
+          "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct-GGUF/resolve/main/Qwen3VL-32B-Instruct-Q4_K_M.gguf"
+        ]
+      },
+      {
+        "name": "mmproj-Qwen3VL-32B-Instruct-F16.gguf",
+        "size": 1196795040,
+        "sha256": "8617824839df91f84b4840ad5084dcf50a1403a435a1f4cfc4d8c84ce6cac2fc",
+        "sources": [
+          "https://modelscope.cn/models/Qwen/Qwen3-VL-32B-Instruct-GGUF/resolve/master/mmproj-Qwen3VL-32B-Instruct-F16.gguf",
+          "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct-GGUF/resolve/main/mmproj-Qwen3VL-32B-Instruct-F16.gguf"
+        ]
+      }
+    ],
+    "size": 20958945472,
+    "source": "Qwen 官方仓库 · 魔搭优先 / Hugging Face 备用",
+    "checked": "2026-11-04",
+    "provider": "Qwen",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "ministral3-3b",
+    "provider": "Mistral AI",
+    "name": "Ministral 3 3B Instruct",
+    "tag": "frameshelf-ministral3:3b",
+    "parameters_b": 3,
+    "quantization": "Q4_K_M + BF16 projector",
+    "files": [
+      {
+        "name": "Ministral-3-3B-Instruct-2512-BF16-mmproj.gguf",
+        "size": 841501856,
+        "sha256": "70ca26e41ecea9da997e2887462ad68b848fbf64da011ff4107bbe7353519ee0",
+        "sources": [
+          "https://modelscope.cn/models/mistralai/Ministral-3-3B-Instruct-2512-GGUF/resolve/master/Ministral-3-3B-Instruct-2512-BF16-mmproj.gguf",
+          "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF/resolve/main/Ministral-3-3B-Instruct-2512-BF16-mmproj.gguf"
+        ]
+      },
+      {
+        "name": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+        "size": 2147023008,
+        "sha256": "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8",
+        "sources": [
+          "https://modelscope.cn/models/mistralai/Ministral-3-3B-Instruct-2512-GGUF/resolve/master/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+          "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF/resolve/main/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf"
+        ]
+      }
+    ],
+    "size": 2988524864,
+    "source": "Mistral AI 官方仓库 · 魔搭优先 / HF 备用",
+    "checked": "2026-11-04",
+    "minimum_ram_gb": 16,
+    "use": "轻量的多语言画面识别，适合尝试不同的素材描述风格。",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "ministral3-8b",
+    "provider": "Mistral AI",
+    "name": "Ministral 3 8B Instruct",
+    "tag": "frameshelf-ministral3:8b",
+    "parameters_b": 8,
+    "quantization": "Q4_K_M + BF16 projector",
+    "files": [
+      {
+        "name": "Ministral-3-8B-Instruct-2512-BF16-mmproj.gguf",
+        "size": 858283168,
+        "sha256": "e799380f596d152ff4026a72d409ecc89c96cd437676804bc3f2ab3bd6b486ec",
+        "sources": [
+          "https://modelscope.cn/models/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/master/Ministral-3-8B-Instruct-2512-BF16-mmproj.gguf",
+          "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/main/Ministral-3-8B-Instruct-2512-BF16-mmproj.gguf"
+        ]
+      },
+      {
+        "name": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+        "size": 5198911904,
+        "sha256": "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761",
+        "sources": [
+          "https://modelscope.cn/models/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/master/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+          "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/main/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf"
+        ]
+      }
+    ],
+    "size": 6057195072,
+    "source": "Mistral AI 官方仓库 · 魔搭优先 / HF 备用",
+    "checked": "2026-11-04",
+    "minimum_ram_gb": 24,
+    "use": "轻量的多语言画面识别，适合尝试不同的素材描述风格。",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "gemma4-12b",
+    "provider": "Google",
+    "name": "Gemma 4 12B IT QAT",
+    "tag": "frameshelf-gemma4:12b",
+    "parameters_b": 12,
+    "quantization": "QAT Q4_0 + projector",
+    "files": [
+      {
+        "name": "gemma-4-12b-it-qat-q4_0.gguf",
+        "size": 6975879296,
+        "sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+        "sources": [
+          "https://modelscope.cn/models/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/master/gemma-4-12b-it-qat-q4_0.gguf",
+          "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/main/gemma-4-12b-it-qat-q4_0.gguf"
+        ]
+      },
+      {
+        "name": "mmproj-gemma-4-12b-it-qat-q4_0.gguf",
+        "size": 175115616,
+        "sha256": "cb018338a7538a9814d994bfe54644c71eb7ed54e31eae2f721e45fd3c260da7",
+        "sources": [
+          "https://modelscope.cn/models/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/master/mmproj-gemma-4-12b-it-qat-q4_0.gguf",
+          "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/main/mmproj-gemma-4-12b-it-qat-q4_0.gguf"
+        ]
+      }
+    ],
+    "size": 7150994912,
+    "source": "Google 官方仓库 · 魔搭优先 / HF 备用",
+    "checked": "2026-11-04",
+    "minimum_ram_gb": 32,
+    "use": "支持图片和视频画面理解，适合较大内存电脑。",
+    "license": "以 Google 模型仓库许可为准"
+  }
+]

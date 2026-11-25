@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://huggingface.co/onnx-community/ast-finetuned-audioset-10-10-0.4593-ONNX/resolve/2fe67046c486b8b8bc90a7b469239b2dec822f72/config.json",
+    "file": "config.json",
+    "sha256": "d4d347e95b00f4b1a0ea7eaf32bbbb2c246539ce1e64da89ffc0700c4a61ac8a",
+    "size": 26860
+  },
+  {
+    "url": "https://www.python.org/ftp/python/3.13.17/python-3.13.17-embed-amd64.zip",
+    "file": "python.zip",
+    "sha256": "9e35319bffedab8b36ad44d8f377cb4f1733bcec257a0b6d04d94f01486ddb38",
+    "size": 11441267
+  },
+  {
+    "url": "https://huggingface.co/onnx-community/ast-finetuned-audioset-10-10-0.4593-ONNX/resolve/2fe67046c486b8b8bc90a7b469239b2dec822f72/preprocessor_config.json",
+    "file": "preprocessor_config.json",
+    "sha256": "8d04ba5a9c6fca5d39d0de2b1fd05ecf79deb589fbba279728bbebac39934231",
+    "size": 297
+  },
+  {
+    "url": "https://raw.githubusercontent.com/snakers4/silero-vad/master/src/silero_vad/data/silero_vad.onnx",
+    "file": "silero_vad.onnx",
+    "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31",
+    "size": 2204103
+  },
+  {
+    "url": "https://huggingface.co/onnx-community/ast-finetuned-audioset-10-10-0.4593-ONNX/resolve/2fe67046c486b8b8bc90a7b469239b2dec822f72/README.md",
+    "file": "README.md",
+    "sha256": "4f81e71962b7ffd9d2174aab1fd7611692bc07aa72d86db4ab85d8efb6601d4d",
+    "size": 399
+  },
+  {
+    "url": "https://huggingface.co/onnx-community/ast-finetuned-audioset-10-10-0.4593-ONNX/resolve/2fe67046c486b8b8bc90a7b469239b2dec822f72/onnx/model_quantized.onnx",
+    "file": "model_quantized.onnx",
+    "sha256": "65116d63d3a34eae4dbb9c403e0f2dd48ef5c576aa38eb4e298e15c5c3d5f741",
+    "size": 90592065
+  },
+  {
+    "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip",
+    "file": "ffmpeg.zip",
+    "sha256": "0e838ebab8e42410d2474455b4635a050e505512de68051951cb5c78127b7098",
+    "size": 205522819
+  },
+  {
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.16/ollama-windows-amd64.zip",
+    "file": "ollama.zip",
+    "sha256": "50fcf5ad54277f2fa5d173ebfc93bcb017adbc0c9ef2314daabc96ca9e6aa64e",
+    "size": 1618244995
+  }
+]

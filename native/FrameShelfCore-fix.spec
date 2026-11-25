@@ -1,0 +1,5 @@
+from pathlib import Path
+root=Path(SPECPATH).parent
+a=Analysis([str(root/'run.py')],pathex=[str(root)],binaries=[],datas=[],hiddenimports=['frameshelf.native_backend','frameshelf.metadata','frameshelf.desktop','frameshelf.library','frameshelf.network_mounts','frameshelf.portable_probe','frameshelf.design','frameshelf.fast_search','frameshelf.semantic_search','frameshelf.people_reference','frameshelf.talking_head','frameshelf.face_matching','frameshelf.project_search','frameshelf.scene_search','frameshelf.description_summary','frameshelf.native_skim','frameshelf.skimming','frameshelf.disk_cache','frameshelf.atlas','frameshelf.indexed_preview','frameshelf.preview','frameshelf.preview_media','frameshelf.models','frameshelf.secure_download','frameshelf.audio','frameshelf.storage','frameshelf.batch_estimate','truststore','truststore._macos','av'],excludes=['PySide6.QtWebEngineCore','PySide6.QtWebEngineWidgets','PySide6.QtPdf','tkinter'],noarchive=False)
+pyz=PYZ(a.pure)
+exe=EXE(pyz,a.scripts,[],exclude_binaries=True,name='FrameShelfCore',console=False,argv_emulation=False)
