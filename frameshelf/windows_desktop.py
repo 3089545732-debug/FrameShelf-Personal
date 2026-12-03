@@ -151,11 +151,16 @@ class BackendBridge(QObject):
    payload['paused']=bool(payload.get('state')=='running' and self.backend.pipeline and self.backend.pipeline.paused.is_set())
    try:(self.backend.store.root/'native-task-state.json').write_text(json.dumps(dict(pid=os.getpid(),busy=payload.get('state')=='running',paused=payload['paused'],updated=time.time())))
    except OSError:pass
-  self.event.emit(dict(event=event,**payload))
+  # A task may finish while the window and its Qt objects are being destroyed.
+  # Keep persisting task state, but never send a late signal to a deleted UI.
+  if self.closed:return
+  try:self.event.emit(dict(event=event,**payload))
+  except RuntimeError as error:
+   if 'deleted' not in str(error).lower():raise
  def work(self):
   while True:
    item=self.commands.get()
-   if item is None:return
+   if item is None or self.closed:return
    try:self.backend.command(item)
    except Exception as error:self.emit_event('error',message=str(error))
  def send(self,item):

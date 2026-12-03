@@ -35,7 +35,7 @@ AI 分析的速度取决于模型、CPU、显存、内存和视频长度。建�
 
 ## 快速上手：第一次安装
 
-> 打开 [Releases 下载页](https://github.com/Tsing-Z-QZ/FrameShelf-Personal/releases)，选择对应系统的安装包。GitHub 自动附带的 **Source code** 是源码，不能直接双击当软件用。
+> 打开 [Releases 下载页](https://github.com/3089545732-debug/FrameShelf-Personal/releases)，选择对应系统的安装包。GitHub 自动附带的 **Source code** 是源码，不能直接双击当软件用。
 
 ### 步骤零：确认电脑架构
 
@@ -53,7 +53,7 @@ AI 分析的速度取决于模型、CPU、显存、内存和视频长度。建�
 **Windows**
 
 1. 运行对应的 `FrameShelf-Personal-v0.39.1-Windows-…-Setup.exe`。
-2. 按提示安装，在开始菜单打开“FrameShelf 个人版”。默认安装在当前用户的程序目录，不需要替换公司的 FrameShelf。
+2. 按提示安装，在开始菜单打开“FrameShelf 个人版”。默认安装在当前用户的程序目录。
 3. 当前安装器未使用商业代码签名证书。若系统提示未知发布者，请核对下载来源和随 Release 提供的 SHA-256。
 
 ### 步骤二：添加自己的素材
@@ -99,9 +99,9 @@ AI 分析的速度取决于模型、CPU、显存、内存和视频长度。建�
 
 预览、缩略图、描述和索引是软件生成的数据。清理预览缓存保留 AI 结果，下次预览会重新生成；删除某个素材集的**分析数据**，则需要重新分析才能按画面或声音内容搜索。移出素材库不会删除原照片和视频。卸载应用也保留这份用户数据，彻底移除时可自己再删除对应文件夹。
 
-个人版使用独立的数据目录和本地服务端口，与公司版分开；安装包没有公司账号设置，也不带作者的已有素材库。
+个人版使用独立的数据目录和本地服务端口；安装包不带作者的已有素材库。
 
-有问题可在 [Issues](https://github.com/Tsing-Z-QZ/FrameShelf-Personal/issues) 留下系统版本、处理器架构、模型和操作步骤。发截图或日志前请去掉自己的路径、照片和私人内容。
+有问题可在 [Issues](https://github.com/3089545732-debug/FrameShelf-Personal/issues) 留下系统版本、处理器架构、模型和操作步骤。发截图或日志前请去掉自己的路径、照片和私人内容。
 
 ## 想看看代码
 
@@ -113,7 +113,7 @@ AI 分析的速度取决于模型、CPU、显存、内存和视频长度。建�
 
 FrameShelf Personal is a local photo and video library. I built it to find remembered shots without having to remember file names. Add files or folders, preview them, optionally analyze their pictures and sounds, and search using a description such as “a silver laptop on a wooden desk.” Saved moments retain their timestamps.
 
-Download the matching installer from [Releases](https://github.com/Tsing-Z-QZ/FrameShelf-Personal/releases). The automatically generated Source code archives are not installers. Apple silicon Macs require macOS 26 or later; Windows packages target x64 or ARM64, not 32-bit Windows.
+Download the matching installer from [Releases](https://github.com/3089545732-debug/FrameShelf-Personal/releases). The automatically generated Source code archives are not installers. Apple silicon Macs require macOS 26 or later; Windows packages target x64 or ARM64, not 32-bit Windows.
 
 The Mac app has been tested on macOS 27.2.1. Both Windows architectures have been exercised inside Windows 11 ARM: ARM64 runs natively, while x64 runs under emulation. Physical Intel/AMD computers, discrete GPUs, and every supported media format have not been tested.
 
